@@ -7,3 +7,6 @@ An area for sharing information and documentation regarding to the Team, the Pro
 * Ross Hardie - Team member 
 * Thomas March - Team member
 
+
+## Code Review Checklist
+https://github.com/GitGotGo1/sem/wiki/Code-Review-1---checklist
