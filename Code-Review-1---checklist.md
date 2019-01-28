@@ -1,4 +1,3 @@
-# Checklist of Code Review 1 
 
 As we progress each sprint heading towards each code review milestone we need to ensure we tick off each requirment for that review meeting. 
 
