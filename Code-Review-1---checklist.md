@@ -8,11 +8,11 @@ The aim of this code review meeting is to check that the project workflow is set
 ### Checklist Submission 1 (16% of CW mark)
 The following must be in place:
 
-*  GitHub project for coursework set-up. - DONE
-*  Product Backlog created. - DONE
+*  GitHub project for coursework set-up. - **DONE**
+*  Product Backlog created. - **DONE**
 *  Project builds to self-contained JAR with Maven.
 *  Dockerfile for project set-up and works. 
-*  Travis CI for project set-up and build is working using JAR, and Docker on Travis CI. - DONE
-*  Correct branches for GitFlow workflow created - includes master, develop, and release branches. - DONE
+*  Travis CI for project set-up and build is working using JAR, and Docker on Travis CI. - **DONE**
+*  Correct branches for GitFlow workflow created - includes master, develop, and release branches. - **DONE**
 *  First release created on GitHub.
 *  Code of Conduct defined.
