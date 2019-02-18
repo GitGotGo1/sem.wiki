@@ -5,10 +5,10 @@ The aim of this code review is to check that task management is set-up and that 
 
 ### The following must be in place:
 
-*  Issues being used on GitHub.
-*  Tasks defined as user stories.
-*  Project integrated with Zube.io.
-*  Kanban/Project Board being used.
-*  Sprint Boards being used.
-*  Full use cases defined.
-*  Use case diagram created.
+*  Issues being used on GitHub. - Done
+*  Tasks defined as user stories. - Done
+*  Project integrated with Zube.io. - Done
+*  Kanban/Project Board being used. - Done
+*  Sprint Boards being used. - Done
+*  Full use cases defined. - Done
+*  Use case diagram created. - Done
