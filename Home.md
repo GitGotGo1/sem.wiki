@@ -18,4 +18,5 @@ https://zube.io/gitgotgo1/sem/w/workspace-1/kanban
 
 ## Code Review Checklist
 https://github.com/GitGotGo1/sem/wiki/Code-Review-1---checklist - COMPLETE
-https://github.com/GitGotGo1/sem/wiki/Code-Review-2---checklist
+https://github.com/GitGotGo1/sem/wiki/Code-Review-2---checklist - COMPLETE
+https://github.com/GitGotGo1/sem/wiki/Code-Review-3-checklist
