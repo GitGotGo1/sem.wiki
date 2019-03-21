@@ -1,6 +1,6 @@
 The aim of this code review is to check that the project is deploying correctly. At this stage, at least 75% of the work of the project should be completed.
 
-##Checklist Submission 4 (10% of CW mark)
+## Checklist Submission 4 (10% of CW mark)
 The following must be in place:
 * Deployment working.
 * Bug reporting system set-up.
