@@ -8,6 +8,9 @@ https://drive.google.com/open?id=1wmElhX1hzWP9JhRrhUrK6Cwd8FcQqz3M
 ## Zube.io
 https://zube.io/gitgotgo1/sem/w/workspace-1/kanban
 
+## Command Line
+docker-compose run app -t -i
+
 
 ## Team Structure: 
 * Dillon Brown - Product Owner
