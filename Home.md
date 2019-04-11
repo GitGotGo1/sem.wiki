@@ -20,7 +20,8 @@ docker-compose run app -t -i
 
 
 ## Code Review Checklist
-https://github.com/GitGotGo1/sem/wiki/Code-Review-1---checklist - COMPLETE
-https://github.com/GitGotGo1/sem/wiki/Code-Review-2---checklist - COMPLETE
-https://github.com/GitGotGo1/sem/wiki/Code-Review-3-checklist - COMPLETE
-https://github.com/GitGotGo1/sem/wiki/Code-Review-4---checklist 
+* https://github.com/GitGotGo1/sem/wiki/Code-Review-1---checklist - COMPLETE
+* https://github.com/GitGotGo1/sem/wiki/Code-Review-2---checklist - COMPLETE
+* https://github.com/GitGotGo1/sem/wiki/Code-Review-3---checklist - COMPLETE
+* https://github.com/GitGotGo1/sem/wiki/Code-Review-4---checklist - COMPLETE
+* https://github.com/GitGotGo1/sem/wiki/Final-Requirements
